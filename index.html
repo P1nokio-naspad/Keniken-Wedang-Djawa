@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link rel="icon" href="assets/Logo circle.png.png">
+    <title>Keniken Wedang Djawa</title>
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg navbar-light nav-color position-fixed w-100">
+      <div class="container-fluid">
+        <a href="#hero">
+          <img src="assets/Logo circle.png" alt="" class="d-inline-block align-text-top">
+        </a>
+       
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item mx-2 text-custom">
+                <a class="nav-link" aria-current="page" href="#hero">Beranda</a>
+              </li>
+              <li class="nav-item mx-2 text-custom">
+                <a class="nav-link" href="#product-section">Produk</a>
+              </li>
+              <li class="nav-item mx-2 text-custom">
+                <a class="nav-link" href="#tentang-kami">Tentang</a>
+              </li>
+              <li class="nav-item mx-2 text-custom">
+                <a class="nav-link" href="#footer">Kontak</a>
+              </li>
+              <button class="nav-link cart-toggle d-lg-none" onclick="openCartSidebar()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" style="display: none;">0</span>
+              </button>
+          </ul>
+        </div>
+        <button class="nav-link cart-toggle d-none d-lg-inline-block" onclick="openCartSidebar()">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" style="display: none;">0</span>
+        </button>
+      </div>
+        </div>
+      </nav>
+
+      <section id="hero" class="hero position-relative" style="background-image: url('assets/delicious-sweet-drink-tamarind-juice-gray-surface\ 1.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- Isi utama -->
+        <div class="container">
+          <div class="row justify-content-center align-items-center min-vh-100">
+            <div class="col-lg-6 col-md-10 col-12 text-start">
+              <div class="hero-content">
+                <h2 class="headline">Rasakan Hangatnya Tradisi dalam Setiap Tegukan</h2>
+                <div class="hero-buttons gap-3 mt-3">
+                  <a href="#product-section" class="btn btn-lg hero-btn">Lihat Produk</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-10 col-12 d-flex justify-content-center">
+              <div class="video-container">
+                <video class="hero-video" controlsList="nodownload nofullscreen noremoteplay" 
+                disablePictureInPicture autoplay muted loop>
+                  <source src="asset/lv_0_20250730092755_1.mp4" type="video/mp4">
+                  Your browser does not support the video tag :/
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section id="product-section" class="product-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title" style="margin-bottom: 10% ;">Produk</h2>
+                </div>
+            </div>
+            
+            <div class="row" id="product-grid">
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="category1" data-product-id="0">
+                    <div class="product-grid-card">
+                        <div class="product-image">
+                            <img src="assets/Produk Wedang Mataram - Keniken Wedang Djawa.jpeg" alt="Wedang Mataram" class="img-fluid">
+                        </div>
+                            <div class="product-overlay">
+                                <h3 class="product-name">Wedang Mataram</h3>
+                            </div>
+                        <!-- Mobile product info -->
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="category1" data-product-id="1">
+                    <div class="product-grid-card">
+                        <div class="product-image">
+                            <img src="assets/Produk 01 - Keniken Wedang Djawa.jpeg" alt="Wedang Secang" class="img-fluid">
+
+                        </div>
+                        <div class="product-overlay">
+                            <h3 class="product-name">Wedang Secang</h3>
+                        </div>
+                        <!-- Mobile product info -->
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="category1" data-product-id="2">
+                    <div class="product-grid-card">
+                        <div class="product-image">
+                            <img src="assets/Produk Wedang Uwuh - Keniken Wedang Djawa.jpeg" alt="Wedang Uwuh" class="img-fluid">
+
+                        </div>
+                        <div class="product-overlay">
+                            <h3 class="product-name">Wedang Uwuh</h3>
+                        </div>
+                        <!-- Mobile product info -->
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 product-item" data-category="category1" data-product-id="3">
+                    <div class="product-grid-card">
+                        <div class="product-image">
+                            <img src="assets/Produk 03 - Keniken Wedang Djawa.jpeg" alt="Wedang Seruni" class="img-fluid">
+
+                        </div>
+                        <div class="product-overlay">
+                            <h3 class="product-name">Wedang Seruni</h3>
+                        </div>
+                        <!-- Mobile product info -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="Testimoni">
+        <div class="slide-container swiper container">
+          <div class="testimoni-header">
+            <h2 class="judul-testimoni">Testimoni Kustomer</h2>
+          </div>
+          <div class="swiper-wrapper">
+              <div class="card swiper-slide testimonial-card">
+                <div class="t-head">
+                  <div class="avatar">
+                    <img src="assets/Person.png" alt="">
+                  </div>
+                  <div class="identity">
+                    <h2 class="name">Mirah Maharani</h2>
+                    <div class="rating-badge"><i class="fa-solid fa-star"></i> 5.0</div>
+                  </div>
+                </div>
+                <div class="comment-box">Udah pernah nyobain Wedang Adu Lima sm Bir Mataram nya, anget , anti masuk angin dan bikin badan segar</div>
+              </div>
+
+              <div class="card swiper-slide testimonial-card">
+                <div class="t-head">
+                  <div class="avatar">
+                    <img src="assets/Person.png" alt="">
+                  </div>
+                  <div class="identity">
+                    <h2 class="name">Arif Gunawan</h2>
+                    <div class="rating-badge"><i class="fa-solid fa-star"></i> 5.0</div>
+                  </div>
+                </div>
+                <div class="comment-box">Wedangnya membuat tubuh hangat di kala malam dan segar di pagi harinya kapan lagi bisa nyoba wedang" Yg lainnya</div>
+              </div>
+
+              <div class="card swiper-slide testimonial-card">
+                <div class="t-head">
+                  <div class="avatar">
+                    <img src="assets/Person.png" alt="">
+                  </div>
+                  <div class="identity">
+                    <h2 class="name">Omahkajoe Studio</h2>
+                    <div class="rating-badge"><i class="fa-solid fa-star"></i> 5.0</div>
+                  </div>
+                </div>
+                <div class="comment-box">Ramuan wedang yang hangat dan nikmat. Takaran rempah yang pas, cocok di ludah. Dan pasti berkhasiat.</div>
+              </div>
+
+              <div class="card swiper-slide testimonial-card">
+                <div class="t-head">
+                  <div class="avatar">
+                    <img src="assets/Person.png" alt="">
+                  </div>
+                  <div class="identity">
+                    <h2 class="name">Mbak Noor</h2>
+                    <div class="rating-badge"><i class="fa-solid fa-star"></i> 5.0</div>
+                  </div>
+                </div>
+                <div class="comment-box">Sebelum diminum hirup dulu aroma rempahnya, nikmati tiap teguknya dan rasakan sensasi di badan anda.
+                    Cocok dinikmati saat malam/udara dingin.
+                    Buat oleh - oleh sangat OK ya.</div>
+              </div>
+          </div>
+      
+        </div>
+      </section>
+
+    <section id="tentang-kami" class="py-5" style="background-color: #ffffff;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 col-md-12">
+                    <h2 class="mb-4" style="font-weight: 600; font-size: 2rem; color: #355B2C;">Tentang Kami</h2>
+                    <p class="mb-4" style="font-size: 1.1rem; line-height: 1.6; color: #000;">
+                        Keniken Anugrah Bintang adalah perusahaan lokal yang memproduksi minuman ringan berbahan dasar rempah dan empon-empon asli Indonesia.
+                            Dibuat dari kekayaan bumi pertiwi, kami berkomitmen untuk menghadirkan minuman yang lezat untuk semua.
+                    </p>
+                    <div class="row g-4 mt-4">
+                        <div class="row-md-6">
+                            <div class="p-4 rounded-3 h-100" style="background-color: #fff; box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1);">
+                                <h4 class="text-center fw-bold mb-3" style="color: #355B2C;">Visi</h4>
+                                <p class="text-center text-dark mb-0">
+                                    Menjadi industri minuman tradisional Indonesia yang digemari, modern dan terpercaya.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row-md-6">
+                            <div class="p-4 rounded-3 h-100" style="background-color: #fff; box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1);">
+                                <h4 class="text-center fw-bold mb-3" style="color: #355B2C;">Misi</h4>
+                                <ul class="text-dark mb-0" style="list-style-type: disc; padding-left: 20px;">
+                                    <li>Memproduksi minuman berkualitas tinggi sesuai standar keamanan pangan.</li>
+                                    <li>Mengembalikan dan meningkatkan kegemaran masyarakat pada minuman tradisional.</li>
+                                    <li>Mengembangkan inovasi produk yang berkelanjutan dan relevan dengan tren masa kini.</li>
+                                    <li>Membantu pemberdayaan petani lokal untuk mendukung ekonomi kerakyatan.</li>
+                                    <li>Menjaga warisan tradisi budaya Indonesia.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12 text-center">
+                    <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+                        <img src="assets/Logo_Keniken_Wedang_Djawa_-_Keniken_Wedang_Djawa_1-removebg-preview.png" alt="" style="height: 80%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="py-5" style="background-color: #355B2C;">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Branding Column -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="text-center text-lg-start">
+                        <div class="d-flex align-items-center justify-content-center justify-content-lg-start mb-3">
+                            <img src="assets/Logo circle.png" class="me-3" style="width: 15%;" alt="">
+                            <h4 class="text-white fw-bold mb-0">Keniken Wedang Djawa</h4>
+                        </div>
+                        <p class="text-white">Keniken Anugrah Bintang adalah perusahaan lokal yang memproduksi minuman ringan berbahan dasar rempah dan empon-empon asli Indonesia.</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Column -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="text-white fw-bold mb-3">Navigasi</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#hero" class="text-white text-decoration-none">Beranda</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#product-section" class="text-white text-decoration-none">Produk</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#tentang-kami" class="text-white text-decoration-none">Tentang</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#footer" class="text-white text-decoration-none">Kontak</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="col-lg-6 col-md-12">
+                    <h5 class="text-white fw-bold mb-3">Kontak Kami</h5>
+                    
+                    <div class="mb-3">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-phone text-white me-3"></i>
+                            <a href="https://wa.me/6285868619585" class="text-white text-decoration-none">+62 858 6861 9585</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-envelope text-white me-3"></i>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kenikenwedangdjawa@gmail.com" class="text-white text-decoration-none" target="_blank">kenikenwedangdjawa@gmail.com</a>                              
+                        </div>
+                    </div>
+
+                    <h6 class="text-white fw-bold mb-3">Follow us</h6>
+                    <div class="d-flex gap-3">
+                        <a href="https://www.instagram.com/keniken.wedangdjawa/?utm_source=ig_web_button_share_sheet" target="_blank" class="text-white" style="font-size: 1.5rem;">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Branch Details in Footer -->
+            <div class=" mt-5 pt-4 border-top border-white justify-content-center">
+                <div>
+                    <div class="container">
+                                <div class="card h-100 border-0 shadow-sm" style="background-color: #f8f9fa;">
+                                    <div class="card-body p-4">
+                                        <h4 class="card-title fw-bold mb-4" style="color: #355B2C;">Lokasi</h4>
+                                        
+                                        <div class="mb-3">
+                                            <strong style="color: #355B2C;">Alamat:</strong>
+                                            <p class="mb-0" style="color: #010101;">Temuwuh Kidul, Balecatur, Kec. Gamping, Kabupaten Sleman, Daerah Istimewa Yogyakarta</p>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <strong style="color: #355B2C;">Jam Buka:</strong>
+                                            <p class="mb-0" style="color: #010101;">Setiap Hari 07:30-17:00 WIB</p>
+                                        </div>
+                                        
+                                        <div class="mb-4">
+                                            <strong style="color: #355B2C;">Lokasi:</strong>
+                                            <a href="https://maps.app.goo.gl/DMsW275R9S5ZUqpD9" target="_blank" class="text-decoration-none ms-2" style="color: #155C53;">Lihat di Peta</a>
+                                        </div>
+                                        
+                                        <!-- Map Embed -->
+                                        <div class="bg-light rounded-3 map-embed">
+                                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d494.0789849564997!2d110.29809608786047!3d-7.828729149431412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7af9c7cd55d3b7%3A0x35c93e0f96dda495!2sKeniken%20Wedang%20Djawa!5e0!3m2!1sid!2sid!4v1757859402270!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                                    </div>
+                                    </div>        
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row mt-4 pt-3 border-top border-secondary border-white">
+                <div class="col-12 text-center">
+                    <p class="text-white mb-0">Copyrights Keniken Anugrah Bintang</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="product-modal-overlay" class="product-modal-overlay" style="display:none;">
+        <div class="product-modal" id="product-modal-content">
+          <!-- Konten popup akan diisi via JavaScript -->
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Keranjang</h3>
+            <button class="close-cart" onclick="closeCartSidebar()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items">
+            <div class="empty-cart">Keranjang kosong</div>
+        </div>
+        <div class="cart-footer">
+            <div class="delivery-options-cart">
+                <h4>Pilih Metode:</h4>
+                <div class="delivery-radio">
+                    <label class="delivery-option">
+                        <input type="radio" name="delivery-cart" value="pickup" checked>
+                        <span class="radio-custom"></span>
+                        <span class="delivery-text">Ambil di Tempat</span>
+                    </label>
+                    <label class="delivery-option">
+                        <input type="radio" name="delivery-cart" value="delivery">
+                        <span class="radio-custom"></span>
+                        <span class="delivery-text">Antar ke Rumah</span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="address-form-cart" id="address-form-cart" style="display: none;">
+                <h4>Alamat Pengiriman:</h4>
+                <div class="form-group">
+                    <label for="address-cart">Alamat Lengkap:</label>
+                    <textarea id="address-cart" placeholder="Masukkan alamat lengkap Anda" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="landmark-cart">Patokan Rumah (Opsional):</label>
+                    <input type="text" id="landmark-cart" placeholder="Contoh: Depan warung Pak Budi">
+                </div>
+            </div>
+
+            <p style="font-size: .8rem; text-align: center; color: #b4b4b4;">Pesanan antar ke rumah khusus untuk Daerah Istimewa Yogyakarta</p>
+            
+            
+            <button class="checkout-btn" onclick="sendWhatsAppMessage()">
+                <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+</body>
+</html>
